@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1527-patients-with-a-condition](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1527-patients-with-a-condition) |
 | [1587-bank-account-summary-ii](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1587-bank-account-summary-ii) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1789-primary-department-for-each-employee) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/1978-employees-whose-manager-left-the-company) |
 | [3421-find-students-who-improved](https://github.com/Aman7894/LeetCode_Syllabus/tree/master/3421-find-students-who-improved) |
